@@ -22,6 +22,30 @@ The application connects teachers and students through a centralized attendance 
 - Supabase Backend Integration
 - Modern SwiftUI Interface
 
+## Application Preview
+
+A visual overview of the EduBridge iOS application, showcasing its modern SwiftUI interface and attendance management experience.
+
+<p align="center">
+  <img src="Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202026-12-10%20at%2014.23.25.png" width="23%">
+  <img src="Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202026-12-10%20at%2014.23.30.png" width="23%">
+  <img src="Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202026-12-10%20at%2014.23.33.png" width="23%">
+  <img src="Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202026-12-10%20at%2014.24.00.png" width="23%">
+</p>
+
+<p align="center">
+  <img src="Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202026-12-10%20at%2014.24.07.png" width="23%">
+  <img src="Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202026-12-10%20at%2014.24.38.png" width="23%">
+  <img src="Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202026-12-10%20at%2014.25.19.png" width="23%">
+  <img src="Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202026-12-10%20at%2014.25.30.png" width="23%">
+</p>
+
+<p align="center">
+  <i>Actual application screenshots captured using the iPhone 17 Pro Simulator.</i>
+</p>
+
+---
+
 ## Technology Stack
 
 | Component | Technology |
